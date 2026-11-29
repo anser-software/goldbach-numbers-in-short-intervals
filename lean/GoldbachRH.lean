@@ -14,3 +14,10 @@ import GoldbachRH.Assembly
 import GoldbachRH.Lemma7
 import GoldbachRH.PrimePowers
 import GoldbachRH.Main
+import GoldbachRH.Prop13Bookkeeping
+import GoldbachRH.Prop13ZeroSums
+import GoldbachRH.Prop13Arith
+import GoldbachRH.Prop13LemmaMain
+import GoldbachRH.Prop13LemmaEn
+import GoldbachRH.Prop13LemmaR
+import GoldbachRH.Prop13Main
