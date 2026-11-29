@@ -1,4 +1,4 @@
-% Version 0.6.1, 25 November 2026.  Build: ~/.local/bin/tectonic -X compile goldbach_short_intervals.tex  (Tectonic 0.17.0).
+% Version 0.7, 29 November 2026.  Build: ~/.local/bin/tectonic -X compile goldbach_short_intervals.tex  (Tectonic 0.17.0).
 % The numbering of Theorem 1 -- Remark 14 is referenced by the Lean formalization and the README;
 % new remarks must stay unnumbered (remark*).
 \documentclass[11pt]{amsart}
@@ -30,7 +30,7 @@
 \title[Goldbach numbers in short intervals]{Goldbach numbers in intervals of length $\log^2 x$\\ under the Riemann hypothesis}
 \author{Anton Vynohradov}
 \urladdr{https://orcid.org/0009-0002-6771-3681}
-\date{Version 0.6.1, 25 November 2026}
+\date{Version 0.7, 29 November 2026}
 \subjclass[2020]{Primary 11P32; Secondary 11M26, 11N05}
 \keywords{Goldbach numbers, short intervals, Riemann hypothesis, explicit formula, Selberg integral}
 
@@ -593,9 +593,10 @@ The research, the proofs and the text were produced largely with the AI model Cl
 \item[--] Lemmas~\ref{lem:schur} and~\ref{lem:BP};
 \item[--] the $\mathcal E$ row of Proposition~\ref{prop:table}, including (L3);
 \item[--] the identity $V_\theta=A+B-P$ with the triangle inequality in \eqref{eq:star};
-\item[--] the range argument for all $x\ge3.9\cdot10^{18}$, by a route independent of \S\ref{sec:proof}.
+\item[--] the range argument for all $x\ge3.9\cdot10^{18}$, by a route independent of \S\ref{sec:proof};
+\item[--] the $\mathcal T$ row of Proposition~\ref{prop:table} from Lemmas~\ref{lem:R}--\ref{lem:arith}, and those lemmas from the inputs listed below (contributed by Bhojanapalli~\cite{Bhojanapalli}). In Lemma~\ref{lem:main}, Step~4, the formal proof bounds the derivative of $|c|^2$ on $[14,1/\ell]$ without the Fourier representation of Step~1. This gives a weaker error term, still inside the bracket of the lemma.
 \end{itemize}
-It takes as hypotheses RH, Schoenfeld's bound~\cite[Thm.~10, (6.3)]{Schoenfeld} for $\theta$ under RH, the explicit formula for $\psi$, the verification~\cite{OHP}, and one statement not yet formalized: the $\mathcal T$ row of Proposition~\ref{prop:table}. Its proof uses Lemma~\ref{lem:kernel}(iii) and Lemmas~\ref{lem:R}--\ref{lem:arith}, besides the parts of Lemma~\ref{lem:kernel} already formalized.
+It takes as hypotheses RH, Schoenfeld's bounds~\cite[Thm.~10, (6.2), (6.3)]{Schoenfeld} for $\psi$ and $\theta$ under RH, the explicit formula for $\psi$, the verification~\cite{OHP}, Chandee's inequality~\cite[Lemma~2.3]{Chandee}, the absence of zeros with $|\gamma|\le14$~\cite{Platt}, and a two-sided form of Trudgian's bound~\eqref{eq:Q}. It also takes as hypotheses the Weil explicit formula~\eqref{eq:weil} for the two test functions of Lemmas~\ref{lem:R} and~\ref{lem:En}, with the pole and archimedean terms evaluated, and three statements of this paper checked by computation: (L2), (L4) and the values $M(0)$, $M'(0)$, $M''(0)$ of \S\ref{sec:main}.
 \item Each cited result used in the proof has been checked against the original publication.
 \end{itemize}
 The analytic part (\S\S\ref{sec:schur}--\ref{sec:arith}) has been checked by hand derivation and numerically against zeta zeros, but not yet by an independent expert. Comments and corrections are welcome. The paper, scripts and Lean formalization are available in the accompanying repository.
@@ -624,6 +625,7 @@ All computations are reproducible with the scripts accompanying this paper. They
 %======================================================================
 \begin{thebibliography}{99}
 \bibitem{Arb} F.~Johansson, Arb: efficient arbitrary-precision midpoint-radius interval arithmetic, \emph{IEEE Trans. Comput.} \textbf{66} (2017), no.~8, 1281--1292. \url{https://doi.org/10.1109/TC.2017.2690633}
+\bibitem{Bhojanapalli} A.~Bhojanapalli, Reduce Prop13T to two specialised explicit formulas and seven cited results, pull request~\#2 (29 November 2026) in the repository of this paper. \url{https://github.com/anser-software/goldbach-numbers-in-short-intervals/pull/2}
 \bibitem{Bombieri} E.~Bombieri, The asymptotic sieve, \emph{Mem. Accad. Naz. dei XL} \textbf{1/2} (1976), 243--269.
 \bibitem{Chandee} V.~Chandee, Explicit upper bounds for $L$-functions on the critical line, \emph{Proc. Amer. Math. Soc.} \textbf{137} (2009), 4049--4063.
 \bibitem{CH} A.~Chirre, M.~V.~Hagen, On Goldbach numbers in short intervals, \emph{Res. Number Theory} \textbf{12} (2026), no.~3, art.~82; arXiv:2512.23534.

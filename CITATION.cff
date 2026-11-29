@@ -5,9 +5,9 @@ authors:
   - family-names: Vynohradov
     given-names: Anton
     orcid: "https://orcid.org/0009-0002-6771-3681"
-version: "0.6.1"
+version: "0.7"
 doi: 10.5281/zenodo.24441477
-date-released: 2026-11-25
+date-released: 2026-11-29
 license: MIT
 type: software
 abstract: >-

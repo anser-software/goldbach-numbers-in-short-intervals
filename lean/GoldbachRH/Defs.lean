@@ -23,7 +23,8 @@ Hypotheses (not proved in Lean):
   in §8, together with Proposition 13). It is used as a hypothesis only by the intermediate
   theorem `goldbach_log_sq`. Most of its proof is now formalized: Lemmas 7 and 8 and the
   `ℰ` row of Proposition 13 are proved (`Lemma7`, `Lemma8`, `PrimePowers`), and the main
-  theorems (`goldbach_log_sq_main` and its corollaries) need only the `𝒯` row (`Prop13T`); see the README.
+  theorems (`goldbach_log_sq_main` and its corollaries) need only the `𝒯` row (`Prop13T`), which
+  `Prop13Main` derives from explicit hypotheses; see the README.
 -/
 
 open Real

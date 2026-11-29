@@ -21,7 +21,8 @@ Hypotheses of the `_main` forms:
   - cited results: RH, Schoenfeld's bound for `θ` under RH (`SchoenfeldTheta`), the explicit
     formula for ψ (`ExplicitFormulaPsi`) and the verification of Oliveira e Silva, Herzog and
     Pardi (`GoldbachVerifiedUpTo (4·10¹⁸)`);
-  - one result of the paper not yet formalized: the `𝒯` row of Proposition 13 (`Prop13T`).
+  - the `𝒯` row of Proposition 13 (`Prop13T`). `GoldbachRH.Prop13.goldbach_log_sq_of_cited`
+    replaces it by the nine explicit hypotheses of `GoldbachRH.Prop13Main`.
 Lemma 6 (the first-moment cover, `cover_lower_bound_fm`), Lemmas 7 and 8, the `ℰ` row of
 Proposition 13 and the range argument are proved.
 -/

@@ -11,9 +11,10 @@ Lemma 8, they imply `WeightedMeanSquareBound`, the right-hand part of (6).
   (RH and the explicit formula for ψ). Proved in `GoldbachRH.Lemma7` (`GoldbachRH.lemma7`).
 * `PrimePowerBound`: the `ℰ` row of Proposition 13, `‖P‖²_ω ≤ δ x² ℰ`. Proved in
   `GoldbachRH.PrimePowers` (`GoldbachRH.primePowerBound`).
-* `Prop13T`: the `𝒯` row of Proposition 13, `𝒯 ≤ δ (T_main + T_pr + R_T)`. **Not yet
-  formalized.** In the paper it rests on Lemmas 4 (ii), (iii), (v) and 9–12; 4 (ii) and (v) are
-  proved in `KernelFourier`.
+* `Prop13T`: the `𝒯` row of Proposition 13, `𝒯 ≤ δ (T_main + T_pr + R_T)`. Derived in
+  `GoldbachRH.Prop13Main` (`GoldbachRH.Prop13.prop13T_of_cited`) from nine explicit hypotheses:
+  two specialised Weil explicit formulas, five cited results and three claims of the paper
+  checked by computation; see the README.
 
 Also proved here: the identity `V_θ = A + B - P` and the triangle inequality step
 (`wms_of_lemmas`).
@@ -31,7 +32,7 @@ def Lemma7 : Prop :=
       ∫⁻ y in Ioi (0 : ℝ), ENNReal.ofReal (Afun δ y ^ 2 * weight x V y)
         ≤ ENNReal.ofReal (x ^ 2) * Tsum δ V
 
-/-- **Proposition 13, row `𝒯`** (not yet formalized). With `L = log x`, `δ = L²/x`, `V = 3√L`:
+/-- **Proposition 13, row `𝒯`** (derived from explicit hypotheses in `Prop13Main`). With `L = log x`, `δ = L²/x`, `V = 3√L`:
 `𝒯 ≤ δ (T_main + T_pr + R_T)`. -/
 def Prop13T : Prop :=
   RiemannHypothesis → ∀ x : ℝ, 3.9e18 ≤ x →
